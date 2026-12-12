@@ -1,0 +1,45 @@
+h1{
+    color: #ffa511;
+    font-family: League Spartan;
+    text-align: center;
+    font-weight: 900;
+    font-size: 55px;
+    white-space: 2px;
+    line-height: 1.5;
+    text-decoration: teal double underline;
+    text-transform: uppercase;
+    
+}
+h3{
+    color: black;
+    font: Georgia;
+}
+
+h4{
+     font-style: Georgia;
+}
+
+a{
+    color: rgb(0 255 0);
+    text-decoration: none;
+}
+p{
+    color: #6F4E37;
+    text-align: center;
+    color: red;
+    font:Georgia;
+    line-height: 30px;
+}
+
+button{
+    color : blueviolet;
+    background-color: white;
+}
+
+textarea{
+    color : #000000;
+}
+
+span{
+    text-decoration: underline;
+}
