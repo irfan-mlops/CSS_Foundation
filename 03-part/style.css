@@ -1,4 +1,12 @@
-h1::first-letter{
+h1::first-letter:{
     color: tomato;
     font-family: 'Courier New';
+}
+
+h1::selection{
+    color: aquamarine;
+}
+
+h1::checkmark{
+    color:yellowgreen;
 }
