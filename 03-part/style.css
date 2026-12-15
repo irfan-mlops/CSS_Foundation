@@ -13,11 +13,29 @@ h1::checkmark{
 
 div{
     height: 100px;
-    color: olivedrab;
+    color: black;
+    font-family: 'Courier New';
+    font-weight: bold;
     width: 1080px;
     background-color: teal;
     border-width: 5px;
     border-color: rgb(139, 67, 0);
     border-style:dotted ;
     border: 6px solid yellow;
+    border-left-color: bisque;
+    border-radius: 15px;
+    border-top-right-radius: 10px;
+    padding-top: 50px;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
+
+button{
+
+    border-radius:  10px;
+    background-color: turquoise;
+
+    padding-left: 30px;
+    padding-right: 30px;
 }
