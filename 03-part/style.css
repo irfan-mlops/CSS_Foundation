@@ -10,3 +10,14 @@ h1::selection{
 h1::checkmark{
     color:yellowgreen;
 }
+
+div{
+    height: 100px;
+    color: olivedrab;
+    width: 1080px;
+    background-color: teal;
+    border-width: 5px;
+    border-color: rgb(139, 67, 0);
+    border-style:dotted ;
+    border: 6px solid yellow;
+}
