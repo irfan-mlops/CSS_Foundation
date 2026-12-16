@@ -1,0 +1,145 @@
+
+/* ========================================
+   1. CSS Variables
+======================================== */
+
+:root {
+    --color-background: #f1f5f9;
+    --color-surface: #ffffff;
+    --color-primary: #2563eb;
+    --color-text: #1e293b;
+    --color-muted: #64748b;
+
+    --radius-card: 16px;
+
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+
+    --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ========================================
+   2. CSS Reset
+======================================== */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+
+/* ========================================
+   3. Main Layout
+======================================== */
+
+.profile-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: var(--spacing-lg);
+}
+
+
+/* ========================================
+   4. Profile Card
+======================================== */
+
+.profile-card {
+    width: 100%;
+    max-width: 380px;
+    padding: 32px;
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-card);
+    text-align: center;
+}
+
+
+/* ========================================
+   5. Profile Avatar
+======================================== */
+
+.profile-card__avatar {
+    margin-bottom: var(--spacing-lg);
+}
+
+.profile-card__avatar img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+
+/* ========================================
+   6. Profile Content
+======================================== */
+
+.profile-card__name {
+    margin: 0 0 var(--spacing-sm);
+    font-size: 24px;
+}
+
+.profile-card__role {
+    margin: 0 0 var(--spacing-md);
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.profile-card__description {
+    margin: 0 0 var(--spacing-lg);
+    color: var(--color-muted);
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   7. Button
+======================================== */
+
+.profile-card__button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--color-primary);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.profile-card__button:hover {
+    background-color: #1d4ed8;
+}
+
+.profile-card__button:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   8. Responsive Design
+======================================== */
+
+@media (max-width: 480px) {
+    .profile-card {
+        padding: 24px;
+    }
+
+    .profile-card__name {
+        font-size: 21px;
+    }
+}
