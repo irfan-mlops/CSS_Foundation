@@ -1,0 +1,26 @@
+div{
+    height: 150px;
+    width: 300px;
+    background-color: grey;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 1em;
+    margin-right: 1em;
+    margin-left: 2em;
+}
+
+#same{
+    display: inline-block;
+    background-color: pink;
+    border: 2px solid black;
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+    padding: 20px;
+    margin: 20px;
+
+}
+
+li{
+    display: inline;
+}
