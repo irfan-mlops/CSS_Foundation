@@ -1,0 +1,49 @@
+#section{
+    margin-top: 200px;
+
+}
+div{
+    height: 700px;
+    width: 1400px;
+    background-color:thistle;
+    border: 2px solid;
+    border-color: black;
+    margin: 5px auto;
+    text-align: center;
+    transform: rotateY(45deg);
+    transition-duration: 2s;
+    box-shadow: 2px 2px 8px black;
+    background-size: cover;
+    background-image: url('E:\\Full Stack Development\\CSS_Foundation\\04-part\\back.avif');
+
+}
+
+/* div:nth-of-type(2n){
+    background-color: blueviolet;
+    
+}
+div:nth-of-type(3n){
+    background-color: rgb(43, 226, 98);
+    
+}
+#one:hover{
+    transform: rotate(-180deg);
+    transform: scale(1.5);
+    
+}
+
+#two:hover{
+    transform:scale(0.5,2.5)
+}
+
+#three:hover{
+    transform: translateY(100px);
+}
+
+#four:hover{
+    transform: skewX(30deg);
+}
+
+#five:hover{
+    transform: rotate(45deg) translateX(100px);
+} */
