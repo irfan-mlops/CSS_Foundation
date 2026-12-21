@@ -1,0 +1,33 @@
+.Container{
+    height: 700px;
+    width: 700px;
+    margin: 10px auto;
+    background-color: rgb(216, 234, 181);
+    border: 2px solid black;
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-content: space-between;
+    align-items: baseline;
+    transition: 1s;
+
+}
+.Container:hover{
+    background-color: cadetblue;
+}
+
+h1{
+    color:tomato;
+    text-align: center;
+    text-shadow: 8px;
+}
+
+div{
+    height: 120px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    border: 2px solid black;
+}
