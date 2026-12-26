@@ -1,0 +1,80 @@
+body{
+    background-color: wheat;
+    animation-name:coloranimate;
+    animation-duration: 10s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+
+}
+
+
+.box{
+    height: 50px;
+
+    width: 100px;
+    text-align: center;
+    background-color: rgb(174, 222, 223);
+    border: 2px solid snow;
+    /* animation-namesn: widthanimate;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite; */
+    animation: widthanimate 5s ease-in 0s  infinite normal;
+}
+@keyframes widthanimate{
+    from{
+        width:0px ;
+        height:0px ;
+    }
+    to{
+        width: 600px;
+        height: 200px;
+        border-radius: 10%;
+        background-color: yellowgreen;
+
+    }
+}
+@keyframes coloranimate{
+    from{
+        background-color: brown;
+    }
+    to{
+        background-color: teal;
+    }
+}
+
+h1{
+    color: white;
+    font-size: 32px;
+    text-align: center;
+
+}
+
+@media(min-width: 700px){
+    h1{
+        color: yellow;
+    }
+}
+
+@media(max-width: 400px){
+    h1{
+        color: green;
+    }
+}
+
+
+@media(width: 405px){
+    h1{
+        color: orange;
+    }
+}
+
+@media(orientation: landscape){
+    h1{
+        background-color: thistle;
+        color: sienna;
+    }
+}
