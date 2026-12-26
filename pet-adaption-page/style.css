@@ -1,0 +1,66 @@
+body{
+    text-align: center;
+    background-color: papayawhip;
+}
+h2{
+    color: #C3602A;
+}
+span{
+    color: rgb(94, 71, 14);
+}
+
+#pets{
+    display:flex;
+    justify-content: center;
+    /* justify-self: center; */
+    gap: 100px;
+}
+
+.card{
+    width: 350px;
+    /* height: 600px; */
+    border:2px solid black;
+    border-radius: 7%;
+    padding: 10px;
+    transition: all 2s ease;
+}
+.card:hover{
+    box-shadow: 0 8px 20px rgba(70, 47, 2, 0.553);
+    
+    transform: translateX(50px);
+}
+
+/* h4:hover{ */
+    /* transform: scale(0.8); */
+    /* color: sienna; */
+
+h4 {
+    display: inline-block;
+    font-size: 30px;
+    animation: fontanimate 5s infinite alternate ease-in-out;
+}
+
+@keyframes fontanimate {
+    0% {
+        transform: translateX(-300px);
+        color: red;
+    }
+
+    50% {
+        color: blue;
+    }
+
+    100% {
+        transform: translateX(300px);
+        color: green;
+    }
+}
+img{
+    width: 100%;
+    height: fit-content;
+
+    border-radius: 7%;
+}
+
+
+
