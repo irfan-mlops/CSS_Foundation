@@ -63,3 +63,31 @@ footer {
     font-size: 32px;
     background-color: pink;
 }
+
+@media (width < 720px) {
+
+    nav {
+        grid-column: 1 / 13;
+        grid-row: 2 / 3;
+    }
+
+    .sidebar {
+        grid-column: 1 / 4;
+        grid-row: 3 / 12;
+    }
+
+    main {
+        grid-column: 4 / 13;
+        grid-row: 3 / 12;
+    }
+
+    .ads {
+        grid-column: 1 / 4;
+        grid-row: 12 / 13;
+    }
+
+    footer {
+        grid-column: 4 / 13;
+        grid-row: 12 / 13;
+    }
+}
