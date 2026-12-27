@@ -11,9 +11,9 @@ span{
 
 #pets{
     display:flex;
-    justify-content: center;
+    justify-content: space-evenly;
     /* justify-self: center; */
-    gap: 100px;
+    /* gap: 100px; */
 }
 
 .card{
@@ -62,5 +62,18 @@ img{
     border-radius: 7%;
 }
 
+@media (max-width: 393px){
+    #pets{
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Tablet CSS */
+}
+
+@media (max-width: 480px) {
+    /* Mobile CSS */
+}
 
 

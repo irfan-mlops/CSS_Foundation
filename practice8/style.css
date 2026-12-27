@@ -1,0 +1,65 @@
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: repeat(12, 1fr);
+    gap: 10px;
+    height: 1024px;
+}
+
+
+header {
+    grid-column: 1 / 13;
+    grid-row: 1 / 2;
+    text-align: center;
+    font-size: 32px;
+    background-color: pink;
+}
+
+.sidebar{
+    font-size: 32px;
+    text-align: center;
+    grid-column-start:1;
+    grid-column-end:4;
+    grid-row-start: 2;
+    grid-row-end: 12;
+    background-color: pink;
+}
+
+nav{
+    font-size: 32px;
+    grid-column-start: 4;
+    grid-column-end: 10;
+    grid-row-start:2 ;
+    grid-row-end:3;
+    background-color: pink;
+    text-align: center;
+}
+
+.ads{
+    font-size: 32px;
+    text-align: center;
+    grid-column-start:10;
+    grid-column-end:13;
+    grid-row-start: 2;
+    grid-row-end: 12;
+    background-color: pink;
+}
+
+main{
+    text-align: center;
+    font-size: 32px;
+    grid-column-start: 4;
+    grid-column-end: 10;
+    grid-row-start: 3;
+    grid-row-end: 12;
+    background-color: pink;
+
+}
+footer {
+    grid-column: 1 / 13;
+    grid-row: 12 / 13;
+    text-align: center;
+    font-size: 32px;
+    background-color: pink;
+}
